@@ -24,5 +24,8 @@ The following checks confirm successful setup:
 
 ### Python
 
+
+
+..............   
 ```bash
 python --version
