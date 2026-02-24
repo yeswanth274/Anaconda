@@ -26,6 +26,14 @@ The following checks confirm successful setup:
 
 
 
+
+
+
+jupyter........... added 
+
+
+
+
 ..............   
 ```bash
 python --version
